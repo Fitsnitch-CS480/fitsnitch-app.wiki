@@ -30,3 +30,7 @@ These social accounts exist for API access:
 * Facebook
 * Twitter
 * Instagram
+
+# Zoom
+
+There is a free Zoom account that hosts our Team Meetings
